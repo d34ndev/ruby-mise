@@ -17,6 +17,8 @@ ghcr.io/d34ndev/ruby-mise:latest
   not running; start them with `start-mysql` and `start-redis`.
 - Build dependencies for common native gems: libssl, libyaml, libvips, ffmpeg,
   libmysqlclient and so on.
+- **poppler-utils** (`pdftoppm`, `pdfinfo`, `pdftotext`), which Active Storage
+  uses for PDF previews.
 
 ## Tags
 

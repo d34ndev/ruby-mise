@@ -18,7 +18,7 @@ ENV MISE_DATA_DIR=/mise \
 RUN apt-get update && apt-get install -y --no-install-recommends \
       curl git build-essential ca-certificates gnupg \
       libssl-dev libyaml-dev zlib1g-dev libreadline-dev \
-      libsqlite3-dev libvips ffmpeg pkg-config \
+      libsqlite3-dev libvips ffmpeg poppler-utils pkg-config \
     && rm -rf /var/lib/apt/lists/*
 
 # MySQL 8.4 LTS from MySQL's apt repo. Not MariaDB, which lacks
