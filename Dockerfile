@@ -13,6 +13,7 @@ ENV MISE_DATA_DIR=/mise \
     MISE_CONFIG_DIR=/mise/config \
     MISE_INSTALL_PATH=/usr/local/bin/mise \
     PATH="/mise/shims:/usr/local/bin:${PATH}" \
+    BUNDLE_SILENCE_ROOT_WARNING=1 \
     DEBIAN_FRONTEND=noninteractive
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
