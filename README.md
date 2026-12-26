@@ -10,7 +10,7 @@ ghcr.io/d34ndev/ruby-mise:latest
 
 ## What's in it
 
-- **mise**, with Ruby 3.4, 4.0 & 4.1 and Node 24 preinstalled. A project's
+- **mise**, with Ruby 3.3, 3.4, 4.0 & 4.1 and Node 24 preinstalled. A project's
   `.mise.toml` picks the versions, so `mise install` is usually a no-op.
 - **Wrangler**, Cloudflare's CLI, for deploying Workers and Pages.
 - **MySQL 8.4** (real MySQL, not MariaDB) and **Redis**. They're installed but
