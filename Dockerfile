@@ -55,8 +55,8 @@ RUN curl https://mise.run | sh
 # Every Ruby the projects use. Check the .mise.toml files and billy's CI
 # matrix before removing one. `mise use -g` replaces the global version, so
 # install them all and then make the newest the default.
-RUN mise install ruby@3.3 ruby@3.4 ruby@4.0 && \
-    mise use -g ruby@4.0
+RUN mise install ruby@3.4 ruby@4.0 ruby@4.1 && \
+    mise use -g ruby@4.1
 
 # Node 24 and pnpm, for syncagent's build. corepack adds pnpm without mise
 # knowing, so reshim to put it on PATH.
